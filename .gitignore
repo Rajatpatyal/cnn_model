@@ -1,0 +1,32 @@
+cat > .gitignore <<'EOF'
+# Python environments
+.venv/
+venv/
+tf-gpu/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Model files
+*.keras
+*.h5
+*.pb
+
+# Training outputs
+logs/
+checkpoints/
+runs/
+*.log
+
+# Dataset files
+data/
+datasets/
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+EOF
